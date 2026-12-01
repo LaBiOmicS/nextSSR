@@ -5,7 +5,8 @@ type: software
 authors:
   - name: "LaBiOmicS — Laboratory of Bioinformatics and Omics Sciences, University of Mogi das Cruzes"
     website: "https://github.com/LaBiOmicS"
-version: 0.2.0
+version: 0.2.1
+date-released: 2026-12-01
 license: MIT
 repository-code: "https://github.com/LaBiOmicS/nextSSR"
 url: "https://labiomics.github.io/nextSSR/"

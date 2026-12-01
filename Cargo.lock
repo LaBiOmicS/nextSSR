@@ -352,7 +352,7 @@ dependencies = [
 
 [[package]]
 name = "nextssr"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "anyhow",
  "clap",
@@ -368,7 +368,7 @@ dependencies = [
 
 [[package]]
 name = "nextssr-core"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "rayon",
  "serde",
@@ -377,7 +377,7 @@ dependencies = [
 
 [[package]]
 name = "nextssr-wasm"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "flate2",
  "nextssr-core",

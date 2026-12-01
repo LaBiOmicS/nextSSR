@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 — 2026-12-01
 
 ### Changed
 - Static Linux binaries (musl) use the mimalloc allocator: musl's default allocator made primer design and in-silico PCR about 2.5× slower than the glibc build with several threads. Output is unchanged.
