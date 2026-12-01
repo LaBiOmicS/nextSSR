@@ -20,6 +20,11 @@ use nextssr_core::{
     RecordResult, Stats,
 };
 
+// musl's default allocator scales poorly with many threads; see Cargo.toml.
+#[cfg(target_env = "musl")]
+#[global_allocator]
+static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
+
 const DEFAULT_INI: &str =
     "definition(unit_size,min_repeats):                   1-10 2-6 3-5 4-5 5-5 6-5\n\
 interruptions(max_difference_between_2_SSRs):        100\n\

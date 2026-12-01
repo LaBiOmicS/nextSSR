@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- Static Linux binaries (musl) use the mimalloc allocator: musl's default allocator made primer design and in-silico PCR about 2.5× slower than the glibc build with several threads. Output is unchanged.
+
 ## 0.2.0 — complete rewrite in Rust
 
 The Python 0.1.x series is superseded by a from-scratch implementation.

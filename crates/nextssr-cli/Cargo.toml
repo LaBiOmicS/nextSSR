@@ -23,6 +23,11 @@ rayon = "1.10"
 sha2 = "0.10"
 crossbeam-channel = "0.5"
 
+# musl's default allocator is slow under multi-threaded allocation (primer design was
+# ~2.5x slower than with glibc); the static Linux release binaries use mimalloc instead.
+[target.'cfg(target_env = "musl")'.dependencies]
+mimalloc = { version = "0.1", default-features = false }
+
 [dev-dependencies]
 tempfile = "3"
 flate2 = "1"
